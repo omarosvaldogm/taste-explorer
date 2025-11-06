@@ -30,6 +30,7 @@ class Menu : AppCompatActivity() {
                 R.id.favoritos -> replaceFragment(favoritos())
                 R.id.recomendaciones -> replaceFragment(recomendaciones())
                 R.id.perfil -> replaceFragment(perfil())
+                R.id.prueba -> replaceFragment(pruebagemini())
                 else -> {
                     // Manejar otro caso si es necesario
                 }

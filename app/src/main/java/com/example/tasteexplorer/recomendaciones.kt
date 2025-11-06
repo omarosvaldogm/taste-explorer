@@ -11,6 +11,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.example.tasteexplorer.R
 import com.example.tasteexplorer.Recetas
+
 import com.example.tasteexplorer.Recomendacion
 import com.google.firebase.firestore.FirebaseFirestore
 

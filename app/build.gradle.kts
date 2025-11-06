@@ -1,21 +1,28 @@
+import com.android.build.gradle.internal.cxx.configure.gradleLocalProperties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("com.google.gms.google-services")
+    id ("kotlin-parcelize")
 }
+
 
 android {
     namespace = "com.example.tasteexplorer"
     compileSdk = 34
-
+    val localProperties = gradleLocalProperties(rootDir)
+    val geminiApiKey = localProperties.getProperty("GEMINI_API_KEY") ?: ""
     defaultConfig {
         applicationId = "com.example.tasteexplorer"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
-
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        buildConfigField("String", "GEMINI_API_KEY", "\"${project.findProperty("GEMINI_API_KEY") ?: ""}\"")
+
     }
 
     buildTypes {
@@ -26,11 +33,12 @@ android {
                 "proguard-rules.pro"
             )
         }
+
     }
 
     buildFeatures{
         viewBinding=true
-
+        buildConfig = true
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
@@ -59,6 +67,7 @@ dependencies {
     implementation ("com.github.bumptech.glide:glide:4.12.0")
     annotationProcessor ("com.github.bumptech.glide:compiler:4.12.0")
     implementation ("androidx.fragment:fragment-ktx:1.3.0")
+    implementation("com.google.ai.client.generativeai:generativeai:0.9.0")
 
 
 }
