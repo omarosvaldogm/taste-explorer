@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TasteExplorer</string>
+    <string name="default_language">es</string>
+    <string name="log">Log in</string>
+    <string name="email">EMAIL</string>
+    <string name="pass">PASSWORD</string>
+    <string name="name">NAME</string>
+    <string name="button1">Log in</string>
+    <string name="reg">Register</string>
+    <string name="button2">REGISTER</string>
+    <string name="inicio">Welcome to TasteExplorer</string>
+    <string name="inicio2">Start now! by typing the name of any ingredient</string>
+    <string name="button3">Search</string>
+    <string name="perfil">My Profile</string>
+    <string name="editperfil">Edit profile</string>
+    <string name="recomendadas">Recommended recipes</string>
+    <string name="edit">Edit your profile</string>
+    <string name="edit1">UPDATE</string>
+    <string name="edit2">CANCEL</string>
+    <string name="main1">SIGN IN</string>
+    <string name="main2">SIGN UP</string>
+    <string name="main3">MAYBE LATER</string>
+    <string name="menu1">Home</string>
+    <string name="menu2">Favorites</string>
+    <string name="menu3">Recommendations</string>
+    <string name="menu4">Profile</string>
+    <string name="fav">Favorite Recipes</string>
+    <string name="sesion">Log Out</string>
+    <string name="addrec">ADD RECIPE</string>
+
+
+</resources>

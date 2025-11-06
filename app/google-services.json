@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020830575331",
+    "project_id": "travellink-50840",
+    "storage_bucket": "travellink-50840.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020830575331:android:e9e0a48208ab218886b3d6",
+        "android_client_info": {
+          "package_name": "com.example.tasteexplorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkyKkoE7lK9MT25axfaAgMddkZSl5jGLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/frameLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".perfil">
+
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="0dp"
+        android:layout_height="100dp"
+        android:background="@color/azulfuerte"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="2dp"
+        tools:shadowColor="@color/black"
+        tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/textView13"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:text="@string/perfil"
+            android:textColor="@color/white"
+            android:textSize="35sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imageView7"
+            android:layout_width="195dp"
+            android:layout_height="187dp"
+            android:layout_marginTop="4dp"
+            android:padding="5dp"
+            android:src="@drawable/profile1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.162"
+
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView11"
+            app:shapeAppearanceOverlay="@style/circular"
+            app:strokeColor="@color/black"
+            app:strokeWidth="5dp" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/floatingActionButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="@color/coral"
+            android:clickable="true"
+            android:contentDescription="TODO"
+            android:focusable="true"
+            android:src="@drawable/baseline_photo_camera_24"
+            app:layout_constraintBottom_toBottomOf="@+id/imageView7"
+            app:layout_constraintEnd_toEndOf="@+id/imageView7"
+            tools:ignore="ContentDescription,HardcodedText" />
+
+        <TextView
+            android:id="@+id/verNombrePerfil"
+            android:layout_width="269dp"
+            android:layout_height="59dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/fondo_redondeado"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:gravity="center"
+            android:text=""
+            android:textColor="@color/fondo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.841"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView11" />
+
+        <Button
+            android:id="@+id/EditPerfil"
+            android:layout_width="300dp"
+            android:layout_height="51dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/fondo_boton"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:padding="10dp"
+            android:text="@string/editperfil"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.085"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageView7" />
+
+        <TextView
+            android:id="@+id/verUsuarioPerfil"
+            android:layout_width="269dp"
+            android:layout_height="59dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/fondo_redondeado"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:gravity="center"
+            android:text=""
+            android:textColor="@color/fondo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.841"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/verCorreoPerfil" />
+
+        <TextView
+            android:id="@+id/verCorreoPerfil"
+            android:layout_width="269dp"
+            android:layout_height="59dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/fondo_redondeado"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:gravity="center"
+            android:text=""
+            android:textColor="@color/fondo"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.841"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/verNombrePerfil" />
+
+        <Button
+            android:id="@+id/cerrarsesion"
+            android:layout_width="300dp"
+            android:layout_height="51dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/fondo_boton"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:padding="10dp"
+            android:text="@string/sesion"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.085"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/EditPerfil" />
+
+        <Button
+            android:id="@+id/addreceta"
+            android:layout_width="300dp"
+            android:layout_height="51dp"
+            android:layout_marginTop="23dp"
+            android:background="@drawable/fondo_boton"
+            android:fontFamily="@font/open_sans_extrabold"
+            android:padding="10dp"
+            android:text="@string/addrec"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.87"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/verUsuarioPerfil" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">TasteExplorer</string>
+    <string name="default_language">es</string>
+    <string name="log">Inicia tu sesión</string>
+    <string name="email">CORREO</string>
+    <string name="pass">CONTRASEÑA</string>
+    <string name="name">NOMBRE</string>
+    <string name="button1">Iniciar Sesión</string>
+    <string name="reg">Registrate</string>
+    <string name="button2">REGISTRAR</string>
+    <string name="inicio">Bienvenido a TasteExplorer</string>
+    <string name="inicio2">¡Comienza ahora! escribiendo el nombre de cualquier ingrediente</string>
+    <string name="button3">Buscar</string>
+    <string name="perfil">Mi Perfil</string>
+    <string name="editperfil">Editar perfil</string>
+    <string name="recomendadas">Recetas Recomendadas</string>
+    <string name="edit">Edita tu perfil</string>
+    <string name="edit1">ACTUALIZAR</string>
+    <string name="edit2">CANCELAR</string>
+    <string name="main1">INICIAR SESIÓN</string>
+    <string name="main2">REGÍSTRATE</string>
+    <string name="main3">QUIZÁ MÁS TARDE</string>
+    <string name="menu1">Inicio</string>
+    <string name="menu2">Tus recetas</string>
+    <string name="menu3">Recomendaciones</string>
+    <string name="menu4">Perfil</string>
+    <string name="fav">Tus recetas</string>
+    <string name="sesion">CERRAR SESIÓN</string>
+    <string name="addrec">AÑADIR RECETA</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+</resources>

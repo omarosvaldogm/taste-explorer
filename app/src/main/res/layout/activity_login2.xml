@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    tools:context=".login2">
+
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="250dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="4dp"
+        android:rotationX="8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/picsart_24_01_26_12_53_59_548"  />
+
+    <TextView
+        android:id="@+id/textView14"
+        android:layout_width="283dp"
+        android:layout_height="86dp"
+        android:fontFamily="@font/open_sans_extrabold"
+        android:gravity="center"
+        android:text="@string/log"
+        android:textColor="@color/white"
+        android:textSize="35dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView8" />
+
+    <EditText
+        android:id="@+id/Email1"
+        android:layout_width="269dp"
+        android:layout_height="59dp"
+        android:background="@drawable/fondo_redondeado"
+        android:ems="10"
+        android:fontFamily="@font/open_sans_extrabold"
+        android:hint="@string/email"
+        android:inputType="textEmailAddress"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView14"
+        app:layout_constraintVertical_bias="0.086" />
+
+    <EditText
+        android:id="@+id/password1"
+        android:layout_width="269dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="28dp"
+        android:background="@drawable/fondo_redondeado"
+        android:ems="10"
+        android:fontFamily="@font/open_sans_extrabold"
+        android:hint="@string/pass"
+        android:inputType="textPassword"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Email1" />
+
+    <Button
+        android:id="@+id/Login1"
+        android:layout_width="269dp"
+        android:layout_height="59dp"
+        android:background="@drawable/fondo_boton"
+        android:fontFamily="@font/open_sans_extrabold"
+        android:gravity="center"
+        android:text="@string/button1"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.549"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="548dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
